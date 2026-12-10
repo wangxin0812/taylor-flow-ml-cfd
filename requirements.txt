@@ -1,0 +1,10 @@
+# Fitted pipeline versions are pinned for reliable deserialization.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.7.2
+joblib==1.5.3
+openpyxl==3.1.5
+matplotlib==3.10.8
+xgboost-cpu==3.2.0; sys_platform == "linux"
+xgboost==3.2.0; sys_platform != "linux"

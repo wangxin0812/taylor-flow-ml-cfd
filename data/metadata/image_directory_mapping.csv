@@ -1,0 +1,7 @@
+original_group,new_directory,interpretation
+T,data/vof_images/layout_t/wg_1_mm,layout tag retained; gas-inlet width inferred from source naming and dataset
+T 0.2,data/vof_images/layout_t/wg_0p2_mm,layout tag retained; gas-inlet width inferred from source naming and dataset
+T 0.6,data/vof_images/layout_t/wg_0p6_mm,layout tag retained; gas-inlet width inferred from source naming and dataset
+g 1 0.2,data/vof_images/layout_g1/wg_0p2_mm,layout tag retained; gas-inlet width inferred from source naming and dataset
+g 1 0.6,data/vof_images/layout_g1/wg_0p6_mm,layout tag retained; gas-inlet width inferred from source naming and dataset
+g 1 1,data/vof_images/layout_g1/wg_1_mm,layout tag retained; gas-inlet width inferred from source naming and dataset

@@ -1,0 +1,19 @@
+{
+  "source_archives": [
+    {
+      "name": "final for paper.zip",
+      "sha256": "8b00e45839bc0e859a10fb74be45efc70fe2726abe525e2faf68e970bfc3b642"
+    },
+    {
+      "name": "tupian.zip",
+      "sha256": "a5e1ff9e4b8b40cc3a6ceb4ffd3e7c5ad5741563438eeb2c42dc4fce84a05db6"
+    }
+  ],
+  "normalization": {
+    "data_values": "preserved",
+    "model_bytes": "preserved",
+    "vof_image_bytes": "preserved",
+    "result_figure_bytes": "preserved",
+    "source_code": "path and launch configuration updated; original scientific operations retained"
+  }
+}

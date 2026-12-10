@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.egg-info/
+build/
+dist/
+runs/
+.pytest_cache/

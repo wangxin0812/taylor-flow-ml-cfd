@@ -1,0 +1,966 @@
+[
+  {
+    "file": "models/classification/internal_circulation/dt.joblib",
+    "target": "y_circulation",
+    "model": "DT",
+    "estimator": "DecisionTreeClassifier",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "ccp_alpha": 1.2294480082606607e-06,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 14,
+      "max_features": 0.8,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 2.943786049265683e-08,
+      "min_samples_leaf": 6,
+      "min_samples_split": 7,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 0,
+      "splitter": "best"
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_PR_AUC_mean": 0.9559972394755004,
+      "best_cv_PR_AUC_std": 0.05802320434924921,
+      "best_cv_split_scores": "[0.9682539682539683, 1.0, 0.9682539682539683, 0.8434782608695652, 1.0]",
+      "best_params": "{'m__ccp_alpha': np.float64(1.2294480082606607e-06), 'm__max_depth': 14, 'm__max_features': 0.8, 'm__min_impurity_decrease': np.float64(2.943786049265683e-08), 'm__min_samples_leaf': 6, 'm__min_samples_split': 7}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/classification/internal_circulation/gbr.joblib",
+    "target": "y_circulation",
+    "model": "GBR",
+    "estimator": "GradientBoostingClassifier",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "ccp_alpha": 0.0,
+      "criterion": "friedman_mse",
+      "init": null,
+      "learning_rate": 0.14891922032600863,
+      "loss": "log_loss",
+      "max_depth": 4,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 3,
+      "min_samples_split": 5,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 294,
+      "n_iter_no_change": null,
+      "random_state": 0,
+      "subsample": 0.8808373099551677,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_PR_AUC_mean": 0.9869841269841271,
+      "best_cv_PR_AUC_std": 0.01594902436454663,
+      "best_cv_split_scores": "[0.9682539682539684, 1.0, 1.0, 1.0, 0.9666666666666666]",
+      "best_params": "{'m__learning_rate': np.float64(0.14891922032600863), 'm__max_depth': 4, 'm__max_features': None, 'm__min_samples_leaf': 3, 'm__min_samples_split': 5, 'm__n_estimators': 294, 'm__subsample': np.float64(0.8808373099551677)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/classification/internal_circulation/logit.joblib",
+    "target": "y_circulation",
+    "model": "Logit",
+    "estimator": "LogisticRegression",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "C": 224.2012371372442,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 3000,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 0,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_PR_AUC_mean": 0.9936507936507937,
+      "best_cv_PR_AUC_std": 0.01269841269841274,
+      "best_cv_split_scores": "[0.9682539682539681, 1.0, 1.0, 1.0, 1.0]",
+      "best_params": "{'m__C': np.float64(224.2012371372442), 'm__penalty': 'l2', 'm__solver': 'lbfgs'}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/classification/internal_circulation/rf.joblib",
+    "target": "y_circulation",
+    "model": "RF",
+    "estimator": "RandomForestClassifier",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced_subsample",
+      "criterion": "gini",
+      "max_depth": 15,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 11,
+      "min_samples_split": 22,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 1406,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 0,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_PR_AUC_mean": 0.9869841269841271,
+      "best_cv_PR_AUC_std": 0.01594902436454663,
+      "best_cv_split_scores": "[0.9682539682539683, 1.0, 1.0, 0.9666666666666667, 1.0]",
+      "best_params": "{'m__bootstrap': True, 'm__max_depth': 15, 'm__max_features': None, 'm__min_samples_leaf': 11, 'm__min_samples_split': 22, 'm__n_estimators': 1406}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/classification/internal_circulation/svc_rbf.joblib",
+    "target": "y_circulation",
+    "model": "SVC_RBF",
+    "estimator": "SVC",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "C": 216.9571833437954,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": "balanced",
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": 0.07885361470627274,
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 0,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_PR_AUC_mean": 0.9869841269841271,
+      "best_cv_PR_AUC_std": 0.01594902436454668,
+      "best_cv_split_scores": "[0.9682539682539681, 1.0, 1.0, 1.0, 0.9666666666666666]",
+      "best_params": "{'m__C': np.float64(216.9571833437954), 'm__gamma': np.float64(0.07885361470627274)}",
+      "cv_splits": 5,
+      "n_iter": 300
+    }
+  },
+  {
+    "file": "models/classification/internal_circulation/xgb.joblib",
+    "target": "y_circulation",
+    "model": "XGB",
+    "estimator": "XGBClassifier",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "objective": "binary:logistic",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": 0.8115727926861365,
+      "colsample_bytree": 0.9467809128346838,
+      "device": null,
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "feature_weights": null,
+      "gamma": 0.010575758599992944,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": 0.09740512518584205,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": 8,
+      "max_leaves": null,
+      "min_child_weight": 4.437019848119653,
+      "missing": "nan",
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": 3021,
+      "n_jobs": -1,
+      "num_parallel_tree": null,
+      "random_state": 0,
+      "reg_alpha": 2.7224263485625024e-05,
+      "reg_lambda": 2.6017496949966574,
+      "sampling_method": null,
+      "scale_pos_weight": 3.0,
+      "subsample": 0.5586369392392001,
+      "tree_method": null,
+      "validate_parameters": null,
+      "verbosity": null
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_PR_AUC_mean": 0.9869841269841271,
+      "best_cv_PR_AUC_std": 0.01594902436454663,
+      "best_cv_split_scores": "[0.9682539682539683, 1.0, 1.0, 0.9666666666666667, 1.0]",
+      "best_params": "{'m__colsample_bynode': np.float64(0.8115727926861365), 'm__colsample_bytree': np.float64(0.9467809128346838), 'm__gamma': np.float64(0.010575758599992944), 'm__learning_rate': np.float64(0.09740512518584205), 'm__max_depth': 8, 'm__min_child_weight': np.float64(4.437019848119653), 'm__n_estimators': 3021, 'm__reg_alpha': np.float64(2.7224263485625024e-05), 'm__reg_lambda': np.float64(2.6017496949966574), 'm__scale_pos_weight': 3.0, 'm__subsample': np.float64(0.5586369392392001)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/gas_bubble_length/dt.joblib",
+    "target": "Lg_star",
+    "model": "DT",
+    "estimator": "DecisionTreeRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "ccp_alpha": 1.9846785864578066e-05,
+      "criterion": "squared_error",
+      "max_depth": 5,
+      "max_features": 0.8,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 2.529979033982338e-06,
+      "min_samples_leaf": 2,
+      "min_samples_split": 7,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 0,
+      "splitter": "best"
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.797285709404741,
+      "best_cv_R2_exp_std": 0.06571776180098325,
+      "best_cv_split_scores": "[0.67232510405003, 0.8076624636364984, 0.8653301661266707, 0.8294516264615219, 0.811659186748984]",
+      "best_params": "{'m__ccp_alpha': np.float64(1.9846785864578066e-05), 'm__max_depth': 5, 'm__max_features': 0.8, 'm__min_impurity_decrease': np.float64(2.529979033982338e-06), 'm__min_samples_leaf': 2, 'm__min_samples_split': 7}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/gas_bubble_length/gbr.joblib",
+    "target": "Lg_star",
+    "model": "GBR",
+    "estimator": "GradientBoostingRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "alpha": 0.9,
+      "ccp_alpha": 0.0,
+      "criterion": "friedman_mse",
+      "init": null,
+      "learning_rate": 0.2810256404601839,
+      "loss": "huber",
+      "max_depth": 7,
+      "max_features": 0.8,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 12,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 3283,
+      "n_iter_no_change": null,
+      "random_state": 0,
+      "subsample": 0.9637671761851032,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.9296857957862421,
+      "best_cv_R2_exp_std": 0.04213621031241807,
+      "best_cv_split_scores": "[0.9105655876723358, 0.9558392935631322, 0.9681881795710889, 0.8553983950216277, 0.9584375231030258]",
+      "best_params": "{'m__learning_rate': np.float64(0.2810256404601839), 'm__loss': 'huber', 'm__max_depth': 7, 'm__max_features': 0.8, 'm__min_samples_leaf': 12, 'm__min_samples_split': 2, 'm__n_estimators': 3283, 'm__subsample': np.float64(0.9637671761851032)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/gas_bubble_length/rf.joblib",
+    "target": "Lg_star",
+    "model": "RF",
+    "estimator": "RandomForestRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 17,
+      "max_features": 0.8,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 5,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 1163,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 0,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.8213497456455172,
+      "best_cv_R2_exp_std": 0.1206143251057883,
+      "best_cv_split_scores": "[0.6025985518256589, 0.8808973132609259, 0.9500147824118055, 0.79014278250861, 0.8830952982205855]",
+      "best_params": "{'m__bootstrap': True, 'm__max_depth': 17, 'm__max_features': 0.8, 'm__min_samples_leaf': 1, 'm__min_samples_split': 5, 'm__n_estimators': 1163}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/gas_bubble_length/ridge.joblib",
+    "target": "Lg_star",
+    "model": "Ridge",
+    "estimator": "Ridge",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "alpha": 1.0372718288981055,
+      "copy_X": true,
+      "fit_intercept": true,
+      "max_iter": null,
+      "positive": false,
+      "random_state": 0,
+      "solver": "auto",
+      "tol": 0.0001
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.8050709281812924,
+      "best_cv_R2_exp_std": 0.06349327423467636,
+      "best_cv_split_scores": "[0.8400174140478882, 0.8657766699265479, 0.806572754576164, 0.683937630523899, 0.8290501718319634]",
+      "best_params": "{'m__alpha': np.float64(1.0372718288981055)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/gas_bubble_length/svr_rbf.joblib",
+    "target": "Lg_star",
+    "model": "SVR_RBF",
+    "estimator": "SVR",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "C": 2258.704443709307,
+      "cache_size": 200,
+      "coef0": 0.0,
+      "degree": 3,
+      "epsilon": 0.11161306086992515,
+      "gamma": 0.0071143885865466204,
+      "kernel": "rbf",
+      "max_iter": -1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.9083836807358532,
+      "best_cv_R2_exp_std": 0.04235574294798271,
+      "best_cv_split_scores": "[0.8395674348607609, 0.9639180560402498, 0.9041088874346259, 0.9392743416498206, 0.8950496836938081]",
+      "best_params": "{'m__C': np.float64(2258.704443709307), 'm__epsilon': np.float64(0.11161306086992515), 'm__gamma': np.float64(0.0071143885865466204)}",
+      "cv_splits": 5,
+      "n_iter": 300
+    }
+  },
+  {
+    "file": "models/regression/gas_bubble_length/xgb.joblib",
+    "target": "Lg_star",
+    "model": "XGB",
+    "estimator": "XGBRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "objective": "reg:squarederror",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": 0.6302653071896428,
+      "colsample_bytree": 0.5814365578027058,
+      "device": null,
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "feature_weights": null,
+      "gamma": 1.2141633158190336e-08,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": 0.19282761036902404,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": 2,
+      "max_leaves": null,
+      "min_child_weight": 3.28596791856803,
+      "missing": "nan",
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": 3446,
+      "n_jobs": -1,
+      "num_parallel_tree": null,
+      "random_state": 0,
+      "reg_alpha": 0.00018604430944737623,
+      "reg_lambda": 0.6799768465325569,
+      "sampling_method": null,
+      "scale_pos_weight": null,
+      "subsample": 0.9472191802268068,
+      "tree_method": null,
+      "validate_parameters": null,
+      "verbosity": null
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.9298799273938009,
+      "best_cv_R2_exp_std": 0.03702634571711208,
+      "best_cv_split_scores": "[0.8795849165701295, 0.9705092146496052, 0.9459918903871724, 0.8920587446118365, 0.9612548707502615]",
+      "best_params": "{'m__colsample_bynode': np.float64(0.6302653071896428), 'm__colsample_bytree': np.float64(0.5814365578027058), 'm__gamma': np.float64(1.2141633158190336e-08), 'm__learning_rate': np.float64(0.19282761036902404), 'm__max_depth': 2, 'm__min_child_weight': np.float64(3.28596791856803), 'm__n_estimators': 3446, 'm__reg_alpha': np.float64(0.00018604430944737623), 'm__reg_lambda': np.float64(0.6799768465325569), 'm__subsample': np.float64(0.9472191802268068)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/liquid_slug_length/dt.joblib",
+    "target": "Ll_star",
+    "model": "DT",
+    "estimator": "DecisionTreeRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "ccp_alpha": 4.211961696032957e-06,
+      "criterion": "squared_error",
+      "max_depth": 12,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0008269966927055842,
+      "min_samples_leaf": 1,
+      "min_samples_split": 7,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 0,
+      "splitter": "best"
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.7589977998824041,
+      "best_cv_R2_exp_std": 0.1110190802473023,
+      "best_cv_split_scores": "[0.5552982729310252, 0.7978705681052551, 0.7343483093047471, 0.8481069995069517, 0.8593648495640414]",
+      "best_params": "{'m__ccp_alpha': np.float64(4.211961696032957e-06), 'm__max_depth': 12, 'm__max_features': None, 'm__min_impurity_decrease': np.float64(0.0008269966927055842), 'm__min_samples_leaf': 1, 'm__min_samples_split': 7}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/liquid_slug_length/gbr.joblib",
+    "target": "Ll_star",
+    "model": "GBR",
+    "estimator": "GradientBoostingRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "alpha": 0.9,
+      "ccp_alpha": 0.0,
+      "criterion": "friedman_mse",
+      "init": null,
+      "learning_rate": 0.18730454649494196,
+      "loss": "absolute_error",
+      "max_depth": 2,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 9,
+      "min_samples_split": 20,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 3667,
+      "n_iter_no_change": null,
+      "random_state": 0,
+      "subsample": 0.742124534679244,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.7916138703574014,
+      "best_cv_R2_exp_std": 0.2476823208688963,
+      "best_cv_split_scores": "[0.30161293788932475, 0.8440983442888761, 0.9388675923284646, 0.9309469726072306, 0.942543504673111]",
+      "best_params": "{'m__learning_rate': np.float64(0.18730454649494196), 'm__loss': 'absolute_error', 'm__max_depth': 2, 'm__max_features': 'sqrt', 'm__min_samples_leaf': 9, 'm__min_samples_split': 20, 'm__n_estimators': 3667, 'm__subsample': np.float64(0.742124534679244)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/liquid_slug_length/rf.joblib",
+    "target": "Ll_star",
+    "model": "RF",
+    "estimator": "RandomForestRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 9,
+      "max_features": 0.3,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 7,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 1771,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 0,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.6235807698851943,
+      "best_cv_R2_exp_std": 0.3156717726999466,
+      "best_cv_split_scores": "[0.08104808112958894, 0.4569204010647484, 0.7994319786728611, 0.9288232642972807, 0.8516801242614924]",
+      "best_params": "{'m__bootstrap': True, 'm__max_depth': 9, 'm__max_features': 0.3, 'm__min_samples_leaf': 1, 'm__min_samples_split': 7, 'm__n_estimators': 1771}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/liquid_slug_length/ridge.joblib",
+    "target": "Ll_star",
+    "model": "Ridge",
+    "estimator": "Ridge",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "alpha": 56.328651809848026,
+      "copy_X": true,
+      "fit_intercept": true,
+      "max_iter": null,
+      "positive": false,
+      "random_state": 0,
+      "solver": "auto",
+      "tol": 0.0001
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.5723157401513539,
+      "best_cv_R2_exp_std": 0.2487534434465211,
+      "best_cv_split_scores": "[0.2327735518414229, 0.33887231401087503, 0.6992160313735101, 0.9049186718680824, 0.6857981316628796]",
+      "best_params": "{'m__alpha': np.float64(56.328651809848026)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/liquid_slug_length/svr_rbf.joblib",
+    "target": "Ll_star",
+    "model": "SVR_RBF",
+    "estimator": "SVR",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "C": 1493.0219898604976,
+      "cache_size": 200,
+      "coef0": 0.0,
+      "degree": 3,
+      "epsilon": 0.006524239440019404,
+      "gamma": 0.018670404408523557,
+      "kernel": "rbf",
+      "max_iter": -1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.9478229185756545,
+      "best_cv_R2_exp_std": 0.02346051491414792,
+      "best_cv_split_scores": "[0.9168188372978479, 0.94802377900347, 0.9697525080543127, 0.9774629864109234, 0.9270564821117192]",
+      "best_params": "{'m__C': np.float64(1493.0219898604976), 'm__epsilon': np.float64(0.006524239440019404), 'm__gamma': np.float64(0.018670404408523557)}",
+      "cv_splits": 5,
+      "n_iter": 300
+    }
+  },
+  {
+    "file": "models/regression/liquid_slug_length/xgb.joblib",
+    "target": "Ll_star",
+    "model": "XGB",
+    "estimator": "XGBRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "objective": "reg:squarederror",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": 0.6005922927455402,
+      "colsample_bytree": 0.6455954625823185,
+      "device": null,
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "feature_weights": null,
+      "gamma": 3.910219323675728e-07,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": 0.026038214146167558,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": 8,
+      "max_leaves": null,
+      "min_child_weight": 9.779390269630548,
+      "missing": "nan",
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": 3684,
+      "n_jobs": -1,
+      "num_parallel_tree": null,
+      "random_state": 0,
+      "reg_alpha": 0.00017469549686025183,
+      "reg_lambda": 0.010049187515222248,
+      "sampling_method": null,
+      "scale_pos_weight": null,
+      "subsample": 0.7414307764097747,
+      "tree_method": null,
+      "validate_parameters": null,
+      "verbosity": null
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.7665890138824001,
+      "best_cv_R2_exp_std": 0.2378897264770721,
+      "best_cv_split_scores": "[0.3069979015599722, 0.7734309331517262, 0.8701841896337974, 0.9406260717465427, 0.9417059733199618]",
+      "best_params": "{'m__colsample_bynode': np.float64(0.6005922927455402), 'm__colsample_bytree': np.float64(0.6455954625823185), 'm__gamma': np.float64(3.910219323675728e-07), 'm__learning_rate': np.float64(0.026038214146167558), 'm__max_depth': 8, 'm__min_child_weight': np.float64(9.779390269630548), 'm__n_estimators': 3684, 'm__reg_alpha': np.float64(0.00017469549686025183), 'm__reg_lambda': np.float64(0.010049187515222248), 'm__subsample': np.float64(0.7414307764097747)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/unit_cell_length/dt.joblib",
+    "target": "Lsum_star",
+    "model": "DT",
+    "estimator": "DecisionTreeRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "ccp_alpha": 4.774348149917771e-07,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 5.218797779992962e-08,
+      "min_samples_leaf": 4,
+      "min_samples_split": 7,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 0,
+      "splitter": "best"
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.5757170415723334,
+      "best_cv_R2_exp_std": 0.2098970499946292,
+      "best_cv_split_scores": "[0.22249510400798755, 0.8106309766024551, 0.6277105937418459, 0.4757738698668478, 0.7419746636425308]",
+      "best_params": "{'m__ccp_alpha': np.float64(4.774348149917771e-07), 'm__max_depth': None, 'm__max_features': None, 'm__min_impurity_decrease': np.float64(5.218797779992962e-08), 'm__min_samples_leaf': 4, 'm__min_samples_split': 7}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/unit_cell_length/gbr.joblib",
+    "target": "Lsum_star",
+    "model": "GBR",
+    "estimator": "GradientBoostingRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "alpha": 0.9,
+      "ccp_alpha": 0.0,
+      "criterion": "friedman_mse",
+      "init": null,
+      "learning_rate": 0.18730454649494196,
+      "loss": "absolute_error",
+      "max_depth": 2,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 9,
+      "min_samples_split": 20,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 3667,
+      "n_iter_no_change": null,
+      "random_state": 0,
+      "subsample": 0.742124534679244,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.6546614318325299,
+      "best_cv_R2_exp_std": 0.2662795789503541,
+      "best_cv_split_scores": "[0.13303546448205394, 0.7066044091611966, 0.8110000206286372, 0.755663905998693, 0.8670033588920683]",
+      "best_params": "{'m__learning_rate': np.float64(0.18730454649494196), 'm__loss': 'absolute_error', 'm__max_depth': 2, 'm__max_features': 'sqrt', 'm__min_samples_leaf': 9, 'm__min_samples_split': 20, 'm__n_estimators': 3667, 'm__subsample': np.float64(0.742124534679244)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/unit_cell_length/rf.joblib",
+    "target": "Lsum_star",
+    "model": "RF",
+    "estimator": "RandomForestRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "bootstrap": false,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 12,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 2,
+      "min_samples_split": 3,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 457,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 0,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.6138190438667724,
+      "best_cv_R2_exp_std": 0.0956858482443879,
+      "best_cv_split_scores": "[0.45699649983069723, 0.736017084015748, 0.5722386699891994, 0.6234546841261551, 0.680388281372063]",
+      "best_params": "{'m__bootstrap': False, 'm__max_depth': 12, 'm__max_features': None, 'm__min_samples_leaf': 2, 'm__min_samples_split': 3, 'm__n_estimators': 457}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/unit_cell_length/ridge.joblib",
+    "target": "Lsum_star",
+    "model": "Ridge",
+    "estimator": "Ridge",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "alpha": 0.00032101185640307655,
+      "copy_X": true,
+      "fit_intercept": true,
+      "max_iter": null,
+      "positive": false,
+      "random_state": 0,
+      "solver": "auto",
+      "tol": 0.0001
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.3672778410922813,
+      "best_cv_R2_exp_std": 0.1950176720494591,
+      "best_cv_split_scores": "[0.21436965747736658, 0.1080034578439184, 0.34871771458714373, 0.5258987190925417, 0.6393996564604365]",
+      "best_params": "{'m__alpha': np.float64(0.00032101185640307655)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  },
+  {
+    "file": "models/regression/unit_cell_length/svr_rbf.joblib",
+    "target": "Lsum_star",
+    "model": "SVR_RBF",
+    "estimator": "SVR",
+    "steps": [
+      "imp",
+      "sc",
+      "m"
+    ],
+    "parameters": {
+      "C": 77.84887499875929,
+      "cache_size": 200,
+      "coef0": 0.0,
+      "degree": 3,
+      "epsilon": 0.0004125442756057867,
+      "gamma": 0.044492561843899846,
+      "kernel": "rbf",
+      "max_iter": -1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.912563508327558,
+      "best_cv_R2_exp_std": 0.01237270065560794,
+      "best_cv_split_scores": "[0.9169467947627045, 0.9332025077310024, 0.9114640937541045, 0.9046564847380587, 0.8965476606519192]",
+      "best_params": "{'m__C': np.float64(77.84887499875929), 'm__epsilon': np.float64(0.0004125442756057867), 'm__gamma': np.float64(0.044492561843899846)}",
+      "cv_splits": 5,
+      "n_iter": 300
+    }
+  },
+  {
+    "file": "models/regression/unit_cell_length/xgb.joblib",
+    "target": "Lsum_star",
+    "model": "XGB",
+    "estimator": "XGBRegressor",
+    "steps": [
+      "imp",
+      "m"
+    ],
+    "parameters": {
+      "objective": "reg:squarederror",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": 0.5587581102891852,
+      "colsample_bytree": 0.7296500726460593,
+      "device": null,
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "feature_weights": null,
+      "gamma": 4.829203043475111e-06,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": 0.23676469346592793,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": 7,
+      "max_leaves": null,
+      "min_child_weight": 5.920385386145377,
+      "missing": "nan",
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": 2458,
+      "n_jobs": -1,
+      "num_parallel_tree": null,
+      "random_state": 0,
+      "reg_alpha": 0.0005948717074054281,
+      "reg_lambda": 15.201858772833564,
+      "sampling_method": null,
+      "scale_pos_weight": null,
+      "subsample": 0.594374665925265,
+      "tree_method": null,
+      "validate_parameters": null,
+      "verbosity": null
+    },
+    "tuning_record": {
+      "tuned": true,
+      "best_cv_R2_exp_mean": 0.6567312931546974,
+      "best_cv_R2_exp_std": 0.2766587942134851,
+      "best_cv_split_scores": "[0.14312304230213013, 0.5920091718278443, 0.8033930300461386, 0.8681224513536308, 0.8770087702437434]",
+      "best_params": "{'m__colsample_bynode': np.float64(0.5587581102891852), 'm__colsample_bytree': np.float64(0.7296500726460593), 'm__gamma': np.float64(4.829203043475111e-06), 'm__learning_rate': np.float64(0.23676469346592793), 'm__max_depth': 7, 'm__min_child_weight': np.float64(5.920385386145377), 'm__n_estimators': 2458, 'm__reg_alpha': np.float64(0.0005948717074054281), 'm__reg_lambda': np.float64(15.201858772833564), 'm__subsample': np.float64(0.594374665925265)}",
+      "cv_splits": 5,
+      "n_iter": 180
+    }
+  }
+]

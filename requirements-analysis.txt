@@ -1,0 +1,4 @@
+-r requirements.txt
+# Optional tools; exact historical versions were not included in the source archive.
+shap>=0.48
+jupyterlab>=4
